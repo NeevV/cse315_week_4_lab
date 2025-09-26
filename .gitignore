@@ -1,0 +1,29 @@
+# compiled object files
+*.o
+*.obj
+
+# compiled dynamic libraries
+*.so
+*.dll
+*.dylib
+
+# compiled static libraries
+*.a
+*.lib
+
+# executables
+*.out
+*.exe
+main
+a.out
+
+# debug stuff
+*.gch
+*.pch
+
+# mac junk
+.DS_Store
+
+# vscode / IDE settings
+.vscode/
+.idea/
